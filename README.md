@@ -1,6 +1,3 @@
-# TelecomX_MachineLearning_Predictivo
-
----
 
 # 📞 Predicción de Cancelación de Clientes (Churn) - Telecom X
 
