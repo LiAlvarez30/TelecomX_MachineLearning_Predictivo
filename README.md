@@ -3,6 +3,12 @@
 
 Este proyecto forma parte del desafío **Telecom X**, enfocado en la creación de un modelo de Machine Learning capaz de predecir la evasión de clientes. Se aplicaron técnicas avanzadas de preparación de datos, balanceo de clases y comparación de modelos para obtener una solución robusta.
 
+## 📂 Origen de los Datos
+El conjunto de datos utilizado en este proyecto es el **Telco Customer Churn**, originalmente proporcionado por **IBM Sample Data Sets**. Este dataset es el estándar utilizado en el desafío **Telecom X** de Alura.
+
+* **Fuente Original (Kaggle):** [Telco Customer Churn - IBM](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+* **Enlace para carga directa (GitHub Raw):** [IBM Raw Dataset](https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv)
+
 ## 🛠️ Tecnologías Utilizadas
 * **Python** (Pandas, NumPy)
 * **Visualización:** Matplotlib y Seaborn
